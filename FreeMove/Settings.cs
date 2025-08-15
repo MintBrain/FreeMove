@@ -35,7 +35,7 @@ namespace FreeMove
             Full
         }
         //Values
-        public bool AutomaticUpdate = true;
+        public bool AutomaticUpdate = false;
 
         public PermissionCheckLevel PermissionCheck = PermissionCheckLevel.Fast;
 
