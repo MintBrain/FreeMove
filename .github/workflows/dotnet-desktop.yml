@@ -1,6 +1,12 @@
 name: .NET Core Desktop
 
 on:
+  workflow_dispatch:
+    inputs:
+      runtime:
+        description: 'Target runtime (win-x64 or win-x86)'
+        required: true
+        default: 'win-x64'
   push:
     branches: [ "master", "develop" ]
   pull_request:
